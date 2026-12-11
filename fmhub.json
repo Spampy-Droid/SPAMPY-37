@@ -1,1 +1,10 @@
-
+{
+  "displayname": "SPAMPY 37",
+  "what": "Synthwave / 80s custom firmware for SMK-37 Elite and Pro: 16 voices, five tracks, 202 sounds, performance scenes, pad lighting and flexible controller assignment.",
+  "author": "Spampy-Droid",
+  "kinds": ["synth", "groove"],
+  "image": "fmhub-card.jpg",
+  "color": "#00E5FF",
+  "sounds": "licensed: SPAMPY FM-1 sound set",
+  "verify": "hub-bb15f35b"
+}
