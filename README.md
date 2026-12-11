@@ -1,8 +1,8 @@
 # SPAMPY 37
 
-![SPAMPY 37](assets/spampy37.jpg)
+![SPAMPY 37](spampy37-cover.png)
 
-**SPAMPY 37 r10.9** is a custom performance firmware for **SMK-37 Elite** and **SMK-37 Pro**.
+**SPAMPY 37 r10.9** is a custom performance firmware for **SMK-37 Elite** and **SMK-37 Pro**, designed for **Synthwave / 80s** sounds, performance and visual identity.
 
 ## Installation
 
