@@ -111,3 +111,5 @@ Replace one hit in an already recorded Drum pattern with a sound from another ki
 ## Source and Licence
 
 The release includes separate Elite and Pro source archives. The firmware source is based on GPL-3.0-only components; see [LICENSE](LICENSE).
+## Disclaimer
+> **Disclaimer:** SPAMPY 37 is unofficial firmware. Install and use it at your own risk. Always create a full backup with M-Flasher before updating. SPAMPY is not affiliated with M-VAVE.
