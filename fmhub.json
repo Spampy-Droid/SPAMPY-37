@@ -9,6 +9,7 @@
     "m-vave-smk-37-elite",
     "m-vave-smk-37-pro"
   ],
+  "install": "https://spampy-droid.github.io/SPAMPY-37/installer/",
   "image": "fmhub-card.jpg",
   "color": "#00E5FF",
   "sounds": "licensed: SPAMPY FM-1 sound set",

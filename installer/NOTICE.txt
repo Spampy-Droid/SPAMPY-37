@@ -1,0 +1,10 @@
+SPAMPY 37 Installer
+
+This installer includes and modifies the web component of M-Flasher,
+copyright Julius Vitkauskas, licensed under the MIT License.
+
+Source: https://github.com/jvitkauskas/m-flasher
+Full license: M-FLASHER-LICENSE
+
+The SPAMPY-specific interface and bundled SPAMPY 37 r11.1 packages are
+provided by Spampy-Droid under GPL-3.0.
